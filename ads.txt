@@ -1,0 +1,4 @@
+# ads.txt — Korea Trails Edit (placeholder)
+# No advertising is served yet. After AdSense approval, replace the line below
+# with the publisher line from AdSense, in the form:
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0

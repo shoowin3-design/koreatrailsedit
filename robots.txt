@@ -1,0 +1,7 @@
+# Korea Trails Edit — pre-launch robots.txt
+# The site is a local/staging build and must stay out of search engines.
+# At launch: replace the Disallow block with:
+#   User-agent: *
+#   Allow: /
+User-agent: *
+Disallow: /

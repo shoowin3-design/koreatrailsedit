@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Korea Trails Edit">
+  <rect width="64" height="64" rx="12" fill="#1f4e3d"/>
+  <circle cx="46" cy="17" r="6.5" fill="#e9d9b6"/>
+  <path d="M4 46 24 18l9 13 5-7 22 22z" fill="#f7f4ec"/>
+  <path d="M4 50 20 37l8 8 7-6 25 15v2H4z" fill="#b07a3c"/>
+  <path d="M8 54c7-4 12-4 19 0s12 4 19 0 8-2 10-1v11H8z" fill="#466963"/>
+  <circle cx="33" cy="30" r="2.6" fill="#d9932f"/>
+</svg>
