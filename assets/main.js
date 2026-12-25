@@ -40,6 +40,20 @@
       date: '2026-12-25T14:00:00+09:00',
       displayDate: '25 December 2026',
       readTime: '19 min read'
+    },
+    {
+      slug: 'korea-dulle-gil-jeju-olle-guide.html',
+      category: 'dulle-gil',
+      categoryLabel: 'Dulle-gil & City Walls',
+      kicker: 'Korea · Four long walks',
+      title: 'Korea Dulle-gil & Coastal Trails Guide: Seoul Trail 2.0, Bukhansan Dulle-gil, Jeju Olle & Haeparang-gil',
+      shortTitle: 'Korea dulle-gil & coastal trails guide',
+      excerpt: 'How Korea’s long-distance walking trails work in 2026 — Seoul Trail 2.0’s 21 courses, Bukhansan Dulle-gil’s 21 sections, Jeju Olle’s 27 routes and the coast-hugging Korea Dulle-gil, plus stamp passports, transfers and winter hours.',
+      image: 'images/jeju-olle-route-14.webp',
+      imageAlt: 'A quiet lane lined with yellow canola flowers and a low basalt wall on Route 14 of the Jeju Olle Trail',
+      date: '2026-12-25T21:30:00+09:00',
+      displayDate: '25 December 2026',
+      readTime: '22 min read'
     }
   ];
 

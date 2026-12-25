@@ -53,5 +53,23 @@ See [../ASSET_CREDITS.md](../ASSET_CREDITS.md) for the full credit table (photog
 | `deogyusan-ridge.webp` | [File:Deogyusan from Hyangjeok Peak.jpg](https://commons.wikimedia.org/wiki/File:Deogyusan_from_Hyangjeok_Peak.jpg) | Yoo Chung | CC BY-SA 2.5 |
 | `odaesan-birobong.webp` | [File:Birobong Peak.jpg](https://commons.wikimedia.org/wiki/File:Birobong_Peak.jpg) | Lcarrion88 | CC BY-SA 4.0 |
 
+## Article 3 — Korea Dulle-gil & Coastal Trails Guide (`jeju-olle-*`, `seoul-trail-*`, `bukhansan-dullegil-*`, `korea-dulle-gil-*`)
+
+| File | Source page (Wikimedia Commons) | Author | Licence |
+| --- | --- | --- | --- |
+| `jeju-olle-route-14.webp` | [File:Jeju Olle Route 14.jpg](https://commons.wikimedia.org/wiki/File:Jeju_Olle_Route_14.jpg) | Jeju Olle Foundation | CC BY-SA 4.0 |
+| `jeju-olle-arrow-sign.webp` | [File:Arrow signage jejuolle-route-01.jpg](https://commons.wikimedia.org/wiki/File:Arrow_signage_jejuolle-route-01.jpg) | Jeju Olle Foundation | CC BY-SA 4.0 |
+| `jeju-olle-route-20.webp` | [File:Jejuolle Route 20.jpg](https://commons.wikimedia.org/wiki/File:Jejuolle_Route_20.jpg) | Jeju Olle Foundation | CC BY-SA 4.0 |
+| `jeju-olle-ribbon-marker.webp` | [File:Jeju olle trail marker.jpg](https://commons.wikimedia.org/wiki/File:Jeju_olle_trail_marker.jpg) | Sgroey | CC BY-SA 4.0 |
+| `seoul-trail-suraksan-summit.webp` | [File:Summit of Suraksan in 2026.jpg](https://commons.wikimedia.org/wiki/File:Summit_of_Suraksan_in_2026.jpg) | Sadopaul | CC BY-SA 4.0 |
+| `seoul-trail-anyangcheon.webp` | [File:Anyangcheon Stream Walkway in Spring.jpg](https://commons.wikimedia.org/wiki/File:Anyangcheon_Stream_Walkway_in_Spring.jpg) | Shinfull | CC BY-SA 4.0 |
+| `seoul-trail-haneul-park.webp` | [File:Haneul Park Seoul 07.jpg](https://commons.wikimedia.org/wiki/File:Haneul_Park_Seoul_07.jpg) | U2em | CC BY-SA 3.0 |
+| `bukhansan-dullegil-bibong.webp` | [File:Bukhansan, way.jpg](https://commons.wikimedia.org/wiki/File:Bukhansan,_way.jpg) | Olga Lipunova | CC BY-SA 3.0 |
+| `bukhansan-dullegil-cherry.webp` | [File:Bukhansan National Park (북한산국립공원) - Cherry blossom panorama near Daeseomun-gil (대서문길).JPG](https://commons.wikimedia.org/wiki/File:Bukhansan_National_Park_(%EB%B6%81%ED%95%9C%EC%82%B0%EA%B5%AD%EB%A6%BD%EA%B3%B5%EC%9B%90)_-_Cherry_blossom_panorama_near_Daeseomun-gil_(%EB%8C%80%EC%84%9C%EB%AC%B8%EA%B8%B8).JPG) | Tmv23 | CC BY-SA 4.0 |
+| `korea-dulle-gil-haeparang-pohang.webp` | [File:Haeparang-Po.jpg](https://commons.wikimedia.org/wiki/File:Haeparang-Po.jpg) | Dittwjfsdgkvkdjg | CC BY-SA 3.0 |
+| `korea-dulle-gil-namparang-ttangkkeut.webp` | [File:전남 삼남길 땅끝마을.jpg](https://commons.wikimedia.org/wiki/File:%EC%A0%84%EB%82%A8_%EC%82%BC%EB%82%A8%EA%B8%B8_%EB%95%85%EB%81%9D%EB%A7%88%EC%9D%84.jpg) | 아도행 | CC BY-SA 4.0 |
+| `korea-dulle-gil-seohaerang-taean.webp` | [File:Sindu sandhills image 2.jpg](https://commons.wikimedia.org/wiki/File:Sindu_sandhills_image_2.jpg) | Jjw | CC BY-SA 4.0 |
+| `korea-dulle-gil-dmz-peace-01.webp` | [File:DMZ Peace Trail 01 (47684444262).jpg](https://commons.wikimedia.org/wiki/File:DMZ_Peace_Trail_01_(47684444262).jpg) | Republic of Korea (Korea.net) | CC BY-SA 2.0 |
+
 Files marked “spare / gallery” in ASSET_CREDITS.md are reserve images kept for future articles and swaps; they are not embedded in the first two articles.
 
