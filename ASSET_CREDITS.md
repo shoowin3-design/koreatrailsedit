@@ -2,12 +2,12 @@
 
 All photographs in `sites/korea-trails-edit/images/` are real photographs downloaded from Wikimedia Commons and converted to WebP (longest side 1,600 px, quality 80). No AI-generated images, no watermarks, no third-party blog photos, no duplicate files.
 
-Every photo is used under the licence shown below. CC BY and CC BY-SA images are resized adaptations and remain under the same licence as the original; KOGL (Korea Open Government Licence) images are credited as required. Author names are as recorded on the Commons file page. Checked 25 December 2026.
+Every photo is used under the licence shown below. CC BY and CC BY-SA images are resized adaptations and remain under the same licence as the original; KOGL (Korea Open Government Licence) images are credited as required. Author names are as recorded on the Commons file page. Checked 26 December 2026.
 
 | # | File | Commons source | Author | Licence | Date | Size (WebP) | Where used |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | `bukhansan-baegundae.webp` | [File:Baegundae in BukHan Mt.jpg](https://commons.wikimedia.org/wiki/File:Baegundae_in_BukHan_Mt.jpg) | Cube52 | CC BY-SA 4.0 | 2016-04-23 | 1600×900 | Baegundae, Bukhansan (cover and card) |
-| 2 | `bukhansan-city-spring.webp` | [File:Bukhansan Spring in Korea.jpg](https://commons.wikimedia.org/wiki/File:Bukhansan_Spring_in_Korea.jpg) | Jo Hanshin | CC0 | 2022-04-13 | 1600×1067 | spare / gallery |
+| 2 | `bukhansan-city-spring.webp` | [File:Bukhansan Spring in Korea.jpg](https://commons.wikimedia.org/wiki/File:Bukhansan_Spring_in_Korea.jpg) | Jo Hanshin | CC0 | 2022-04-13 | 1600×1067 | Article 4 — cherry blossom below Bukhansan |
 | 3 | `bukhansan-winter.webp` | [File:Bukhansan Winter in Korea.jpg](https://commons.wikimedia.org/wiki/File:Bukhansan_Winter_in_Korea.jpg) | Jo Hanshin | CC0 | 2022-03-19 | 1600×1067 | spare / gallery |
 | 4 | `bukhansanseong-daeseomun.webp` | [File:Bukhansanseong.jpg](https://commons.wikimedia.org/wiki/File:Bukhansanseong.jpg) | Lcarrion88 | CC BY-SA 4.0 | 2017-01-21 | 1600×1192 | Article 1 — Daeseomun gate, Bukhansanseong |
 | 5 | `dobongsan-peaks.webp` | [File:Mount Dobongsan peaks Seoninbong (708m), Manjangbong (718m), Jaunbong (740m) and Shinseondae (730m).JPG](https://commons.wikimedia.org/wiki/File:Mount_Dobongsan_peaks_Seoninbong_%28708m%29%2C_Manjangbong_%28718m%29%2C_Jaunbong_%28740m%29_and_Shinseondae_%28730m%29.JPG) | Kellnerp | CC BY-SA 3.0 | 2013-11-16 | 1600×1065 | spare / gallery |
@@ -42,7 +42,7 @@ Every photo is used under the licence shown below. CC BY and CC BY-SA images are
 | 34 | `hallasan-samgakbong-shelter.webp` | [File:Samgakbong shelter (2025-01).jpg](https://commons.wikimedia.org/wiki/File:Samgakbong_shelter_%282025-01%29.jpg) | Sadopaul | CC BY 4.0 | 2025-01-04 | 1200×1600 | spare / gallery |
 | 35 | `hallasan-trail-post.webp` | [File:Post at Gwaneumsa trail (2025-01).jpg](https://commons.wikimedia.org/wiki/File:Post_at_Gwaneumsa_trail_%282025-01%29.jpg) | Sadopaul | CC BY 4.0 | 2025-01-04 | 1200×1600 | Article 2 — Hallasan trail location post |
 | 36 | `hallasan-sancheondan.webp` | [File:Sancheondan Trailhead.png](https://commons.wikimedia.org/wiki/File:Sancheondan_Trailhead.png) | Jeju Special Self-Governing Province | KOGL Type 0 | n.d. | 1600×1022 | Article 2 — Sancheondan trailhead / bus interchange |
-| 37 | `hallasan-winter-summit.webp` | [File:Winter Hallasan Summit.jpg](https://commons.wikimedia.org/wiki/File:Winter_Hallasan_Summit.jpg) | Jaccoob23 | CC BY-SA 4.0 | 2019-11-20 | 1600×1200 | spare / gallery |
+| 37 | `hallasan-winter-summit.webp` | [File:Winter Hallasan Summit.jpg](https://commons.wikimedia.org/wiki/File:Winter_Hallasan_Summit.jpg) | Jaccoob23 | CC BY-SA 4.0 | 2019-11-20 | 1600×1200 | Article 4 — Hallasan summit rime |
 | 38 | `geumjeongsan-fortress.webp` | [File:금정산성의 봄.jpg](https://commons.wikimedia.org/wiki/File:금정산성의_봄.jpg) | 손묵광 (Son Muk-kwang) | CC BY-SA 4.0 | 2016-05-01 | 1600×1068 | Article 2 — Geumjeongsanseong |
 | 39 | `geumjeongsan-temple-dusk.webp` | [File:Sanseong, Geumjeong-dong, Busan, South Korea.jpg](https://commons.wikimedia.org/wiki/File:Sanseong%2C_Geumjeong-dong%2C_Busan%2C_South_Korea.jpg) | Kevin Rawlings | CC BY-SA 4.0 | 2011-04-17 | 1600×1067 | spare / gallery |
 | 40 | `geumjeongsan-ridge.webp` | [File:Geumjeongsan II.jpg](https://commons.wikimedia.org/wiki/File:Geumjeongsan_II.jpg) | Honza Soukup | CC BY 2.0 | 2008-10-27 | 1600×1060 | spare / gallery |
@@ -61,6 +61,16 @@ Every photo is used under the licence shown below. CC BY and CC BY-SA images are
 | 53 | `korea-dulle-gil-namparang-ttangkkeut.webp` | [File:전남 삼남길 땅끝마을.jpg](https://commons.wikimedia.org/wiki/File:%EC%A0%84%EB%82%A8_%EC%82%BC%EB%82%A8%EA%B8%B8_%EB%95%85%EB%81%9D%EB%A7%88%EC%9D%84.jpg) | 아도행 | CC BY-SA 4.0 | 2014-08-27 | 1600×960 | Article 3 — coastal path at Ttangkkeut, Haenam |
 | 54 | `korea-dulle-gil-seohaerang-taean.webp` | [File:Sindu sandhills image 2.jpg](https://commons.wikimedia.org/wiki/File:Sindu_sandhills_image_2.jpg) | Jjw | CC BY-SA 4.0 | 2017-05-20 | 1600×1067 | Article 3 — Sindu sandhills, Taean (Seohaerang-gil) |
 | 55 | `korea-dulle-gil-dmz-peace-01.webp` | [File:DMZ Peace Trail 01 (47684444262).jpg](https://commons.wikimedia.org/wiki/File:DMZ_Peace_Trail_01_(47684444262).jpg) | Republic of Korea (Korea.net) | CC BY-SA 2.0 | 2019-04-27 | 1600×855 | Article 3 — DMZ Peace Trail, Goseong coast |
+| 56 | `naejangsan-autumn-pavilion.webp` | [File:Naejangsan Pavilion 2.jpg](https://commons.wikimedia.org/wiki/File:Naejangsan_Pavilion_2.jpg) | Tung Thanh Dang | CC BY-SA 3.0 | 2016-11-06 | 1600×1067 | Article 4 — cover (pavilion pond, Naejangsan) |
+| 57 | `jirisan-azalea-ridge.webp` | [File:Jirisan (summer 2013) 04.JPG](https://commons.wikimedia.org/wiki/File:Jirisan_(summer_2013)_04.JPG) | Piotrus | CC BY-SA 3.0 | 2013-05-11 | 1600×1200 | Article 4 — azaleas on a Jirisan ridge |
+| 58 | `seoraksan-biryong-falls.webp` | [File:Biryong Falls 2.jpg](https://commons.wikimedia.org/wiki/File:Biryong_Falls_2.jpg) | Irma2403 | CC BY-SA 3.0 | 2018-05-19 | 1200×1600 | Article 4 — Biryong Falls, Seoraksan |
+| 59 | `seoraksan-footbridge.webp` | [File:Footbridge at Seoraksan National Park.jpg](https://commons.wikimedia.org/wiki/File:Footbridge_at_Seoraksan_National_Park.jpg) | Bernard Gagnon | CC0 | 2022-10-11 | 1600×936 | Article 4 — valley footbridge, Seoraksan |
+| 60 | `naejangsan-maple-tunnel.webp` | [File:Naejangsan Maple Tree Tunnel (41798220261).jpg](https://commons.wikimedia.org/wiki/File:Naejangsan_Maple_Tree_Tunnel_(41798220261).jpg) | Norton Ip from Hong Kong | CC BY-SA 2.0 | 2017-11-13 | 1067×1600 | Article 4 — maple tunnel, Naejangsan |
+| 61 | `seoraksan-autumn-falls.webp` | [File:Seoraksan in the Fall 2- 설악산 단풍.jpg](https://commons.wikimedia.org/wiki/File:Seoraksan_in_the_Fall_2-_%EC%84%A4%EC%95%85%EC%82%B0_%EB%8B%A8%ED%92%8D.jpg) | Joycekim77 | CC BY-SA 3.0 | 2015-10-18 | 1600×1066 | Article 4 — autumn waterfall, Seoraksan |
+| 62 | `chiaksan-autumn-stream.webp` | [File:Autumn in Chiak Mountain.jpg](https://commons.wikimedia.org/wiki/File:Autumn_in_Chiak_Mountain.jpg) | Sohyeon Bak | CC BY-SA 3.0 | 2016-10-23 | 1600×1067 | Article 4 — autumn stream, Chiaksan |
+| 63 | `deogyusan-snow-boardwalk.webp` | [File:Korea-Snow in Mt. Deogyu-Stairway-01.jpg](https://commons.wikimedia.org/wiki/File:Korea-Snow_in_Mt._Deogyu-Stairway-01.jpg) | Byungjoon Kim | CC BY 2.0 | 2009-02-07 | 1600×1067 | Article 4 — winter boardwalk, Deogyusan |
+| 64 | `odaesan-winter-rime.webp` | [File:Odaesan Mountain.jpg](https://commons.wikimedia.org/wiki/File:Odaesan_Mountain.jpg) | Lcarrion88 | CC BY-SA 4.0 | 2017-02-11 | 1600×1200 | Article 4 — rime on the Birobong ridge, Odaesan |
+| 65 | `taebaeksan-winter-ridge.webp` | [File:Taebaeksan 2016 12 30 winter.jpg](https://commons.wikimedia.org/wiki/File:Taebaeksan_2016_12_30_winter.jpg) | Jyuri08 | CC BY-SA 3.0 | 2016-12-30 | 1600×1200 | Article 4 — winter summit ridge, Taebaeksan |
 
 ## Licence notes
 

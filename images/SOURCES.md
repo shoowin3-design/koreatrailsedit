@@ -71,5 +71,22 @@ See [../ASSET_CREDITS.md](../ASSET_CREDITS.md) for the full credit table (photog
 | `korea-dulle-gil-seohaerang-taean.webp` | [File:Sindu sandhills image 2.jpg](https://commons.wikimedia.org/wiki/File:Sindu_sandhills_image_2.jpg) | Jjw | CC BY-SA 4.0 |
 | `korea-dulle-gil-dmz-peace-01.webp` | [File:DMZ Peace Trail 01 (47684444262).jpg](https://commons.wikimedia.org/wiki/File:DMZ_Peace_Trail_01_(47684444262).jpg) | Republic of Korea (Korea.net) | CC BY-SA 2.0 |
 
-Files marked “spare / gallery” in ASSET_CREDITS.md are reserve images kept for future articles and swaps; they are not embedded in the first two articles.
+## Article 4 — Hiking in Korea by Season (`naejangsan-*`, `jirisan-azalea-*`, `seoraksan-*`, `chiaksan-*`, `deogyusan-*`, `odaesan-*`, `taebaeksan-*`; plus two earlier spares)
+
+| File | Source page (Wikimedia Commons) | Author | Licence |
+| --- | --- | --- | --- |
+| `naejangsan-autumn-pavilion.webp` | [File:Naejangsan Pavilion 2.jpg](https://commons.wikimedia.org/wiki/File:Naejangsan_Pavilion_2.jpg) | Tung Thanh Dang | CC BY-SA 3.0 |
+| `jirisan-azalea-ridge.webp` | [File:Jirisan (summer 2013) 04.JPG](https://commons.wikimedia.org/wiki/File:Jirisan_(summer_2013)_04.JPG) | Piotrus | CC BY-SA 3.0 |
+| `seoraksan-biryong-falls.webp` | [File:Biryong Falls 2.jpg](https://commons.wikimedia.org/wiki/File:Biryong_Falls_2.jpg) | Irma2403 | CC BY-SA 3.0 |
+| `seoraksan-footbridge.webp` | [File:Footbridge at Seoraksan National Park.jpg](https://commons.wikimedia.org/wiki/File:Footbridge_at_Seoraksan_National_Park.jpg) | Bernard Gagnon | CC0 |
+| `naejangsan-maple-tunnel.webp` | [File:Naejangsan Maple Tree Tunnel (41798220261).jpg](https://commons.wikimedia.org/wiki/File:Naejangsan_Maple_Tree_Tunnel_(41798220261).jpg) | Norton Ip from Hong Kong | CC BY-SA 2.0 |
+| `seoraksan-autumn-falls.webp` | [File:Seoraksan in the Fall 2- 설악산 단풍.jpg](https://commons.wikimedia.org/wiki/File:Seoraksan_in_the_Fall_2-_%EC%84%A4%EC%95%85%EC%82%B0_%EB%8B%A8%ED%92%8D.jpg) | Joycekim77 | CC BY-SA 3.0 |
+| `chiaksan-autumn-stream.webp` | [File:Autumn in Chiak Mountain.jpg](https://commons.wikimedia.org/wiki/File:Autumn_in_Chiak_Mountain.jpg) | Sohyeon Bak | CC BY-SA 3.0 |
+| `deogyusan-snow-boardwalk.webp` | [File:Korea-Snow in Mt. Deogyu-Stairway-01.jpg](https://commons.wikimedia.org/wiki/File:Korea-Snow_in_Mt._Deogyu-Stairway-01.jpg) | Byungjoon Kim | CC BY 2.0 |
+| `odaesan-winter-rime.webp` | [File:Odaesan Mountain.jpg](https://commons.wikimedia.org/wiki/File:Odaesan_Mountain.jpg) | Lcarrion88 | CC BY-SA 4.0 |
+| `taebaeksan-winter-ridge.webp` | [File:Taebaeksan 2016 12 30 winter.jpg](https://commons.wikimedia.org/wiki/File:Taebaeksan_2016_12_30_winter.jpg) | Jyuri08 | CC BY-SA 3.0 |
+| `bukhansan-city-spring.webp` (earlier spare) | [File:Bukhansan Spring in Korea.jpg](https://commons.wikimedia.org/wiki/File:Bukhansan_Spring_in_Korea.jpg) | Jo Hanshin | CC0 |
+| `hallasan-winter-summit.webp` (earlier spare) | [File:Winter Hallasan Summit.jpg](https://commons.wikimedia.org/wiki/File:Winter_Hallasan_Summit.jpg) | Jaccoob23 | CC BY-SA 4.0 |
+
+Files marked “spare / gallery” in ASSET_CREDITS.md are reserve images kept for future articles and swaps; they are not embedded in the first four articles.
 

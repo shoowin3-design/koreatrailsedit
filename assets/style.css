@@ -1705,3 +1705,8 @@ figcaption .credit { white-space: normal; overflow-wrap: anywhere; }
 .foot__disclaimer { color: #a6b7a9; border-top-color: rgba(233, 226, 211, 0.22); }
 .foot__bottom { color: #9fb2a3; }
 .topbar__coords { color: #a9c2b3; }
+
+/* Korea Trails Edit — mobile table wrapping: keep cell words whole and let the table scroll sideways */
+@media (max-width: 720px) {
+  .prose .fact-table th, .prose .fact-table td { overflow-wrap: normal; word-break: keep-all; min-width: 112px; }
+}

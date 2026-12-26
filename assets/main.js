@@ -54,6 +54,20 @@
       date: '2026-12-25T21:30:00+09:00',
       displayDate: '25 December 2026',
       readTime: '22 min read'
+    },
+    {
+      slug: 'korea-hiking-seasons-foliage-winter-guide.html',
+      category: 'seasonal',
+      categoryLabel: 'Seasonal Trails',
+      kicker: 'Seasonal · A year on the trails',
+      title: 'Hiking in Korea by Season: Spring Blossoms, Monsoon Safety, Autumn Foliage Peaks & Winter Snow Ridges',
+      shortTitle: 'Hiking in Korea by season',
+      excerpt: 'A season-by-season guide to hiking in Korea in 2026–27 — bloom and foliage dates, monsoon and heat rules, winter entry cut-offs on Seoraksan, Hallasan and Deogyusan, and the spring and autumn fire-prevention closures.',
+      image: 'images/naejangsan-autumn-pavilion.webp',
+      imageAlt: 'A traditional Korean pavilion beside a pond at Naejangsan in autumn, framed by red and orange maple leaves',
+      date: '2026-12-26T21:30:00+09:00',
+      displayDate: '26 December 2026',
+      readTime: '20 min read'
     }
   ];
 
