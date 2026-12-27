@@ -68,6 +68,20 @@
       date: '2026-12-26T21:30:00+09:00',
       displayDate: '26 December 2026',
       readTime: '20 min read'
+    },
+    {
+      slug: 'korea-hiking-gear-safety-emergency-guide.html',
+      category: 'gear-safety',
+      categoryLabel: 'Gear & Safety',
+      kicker: 'Gear & Safety · Kit, terrain, apps & 119',
+      title: 'Korea Hiking Gear, Safety & Emergency Guide: What to Pack, Where to Rent, Trail Apps & Calling 119',
+      shortTitle: 'Korea hiking gear, safety & emergency guide',
+      excerpt: 'Boots and crampons for granite slabs and ice, the seasonal kit table, Seoul gear shops and rental centres for foreign visitors, the trail apps that still work in 2026, how to call 119 and describe where you are, and what to do about wild boar, hornets, vipers and ticks.',
+      image: 'images/gear-microspikes-boots.webp',
+      imageAlt: 'Hiking boots fitted with red strap-on microspikes standing in fresh snow',
+      date: '2026-12-27T21:30:00+09:00',
+      displayDate: '27 December 2026',
+      readTime: '30 min read'
     }
   ];
 

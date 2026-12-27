@@ -2,7 +2,7 @@
 
 All photographs in `sites/korea-trails-edit/images/` are real photographs downloaded from Wikimedia Commons and converted to WebP (longest side 1,600 px, quality 80). No AI-generated images, no watermarks, no third-party blog photos, no duplicate files.
 
-Every photo is used under the licence shown below. CC BY and CC BY-SA images are resized adaptations and remain under the same licence as the original; KOGL (Korea Open Government Licence) images are credited as required. Author names are as recorded on the Commons file page. Checked 26 December 2026.
+Every photo is used under the licence shown below. CC BY and CC BY-SA images are resized adaptations and remain under the same licence as the original; KOGL (Korea Open Government Licence) images are credited as required. Author names are as recorded on the Commons file page. Checked 27 December 2026.
 
 | # | File | Commons source | Author | Licence | Date | Size (WebP) | Where used |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -71,6 +71,20 @@ Every photo is used under the licence shown below. CC BY and CC BY-SA images are
 | 63 | `deogyusan-snow-boardwalk.webp` | [File:Korea-Snow in Mt. Deogyu-Stairway-01.jpg](https://commons.wikimedia.org/wiki/File:Korea-Snow_in_Mt._Deogyu-Stairway-01.jpg) | Byungjoon Kim | CC BY 2.0 | 2009-02-07 | 1600×1067 | Article 4 — winter boardwalk, Deogyusan |
 | 64 | `odaesan-winter-rime.webp` | [File:Odaesan Mountain.jpg](https://commons.wikimedia.org/wiki/File:Odaesan_Mountain.jpg) | Lcarrion88 | CC BY-SA 4.0 | 2017-02-11 | 1600×1200 | Article 4 — rime on the Birobong ridge, Odaesan |
 | 65 | `taebaeksan-winter-ridge.webp` | [File:Taebaeksan 2016 12 30 winter.jpg](https://commons.wikimedia.org/wiki/File:Taebaeksan_2016_12_30_winter.jpg) | Jyuri08 | CC BY-SA 3.0 | 2016-12-30 | 1600×1200 | Article 4 — winter summit ridge, Taebaeksan |
+| 66 | `gear-microspikes-boots.webp` | [File:Microspikes shown on hiking boots for traction on snow.jpg](https://commons.wikimedia.org/wiki/File:Microspikes_shown_on_hiking_boots_for_traction_on_snow.jpg) | HopsonRoad | CC BY-SA 4.0 | 2021-01-16 | 1600×1200 | Article 5 — cover (microspikes on winter boots) |
+| 67 | `gear-seorak-stairs.webp` | [File:Trail in Seoraksan National Park 1.jpg](https://commons.wikimedia.org/wiki/File:Trail_in_Seoraksan_National_Park_1.jpg) | Christophe95 | CC BY-SA 4.0 | 2018-10-04 | 1233×1600 | Article 5 — timber staircase, Seoraksan |
+| 68 | `gear-bukhansan-granite.webp` | [File:Korean Billy Goats.jpg](https://commons.wikimedia.org/wiki/File:Korean_Billy_Goats.jpg) | The Lord Byron | CC BY-SA 3.0 | 2017-03-26 | 1280×1600 | Article 5 — granite scramble, Bukhansan |
+| 69 | `gear-hiking-boots-rock.webp` | [File:Hiking Gear Cypress Falls (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Hiking_Gear_Cypress_Falls_(Unsplash).jpg) | Andrew Ly nineteen | CC0 | 2016-10-20 | 1600×1067 | Article 5 — boots and pack on a boulder |
+| 70 | `gear-crampons-steel-boot.webp` | [File:Mointain Boot with Crampons.jpg](https://commons.wikimedia.org/wiki/File:Mointain_Boot_with_Crampons.jpg) | Johnny.m76 | CC BY-SA 3.0 | 2014-03-17 | 1600×1109 | Article 5 — hybrid steel crampon on a boot |
+| 71 | `gear-walking-crampons.webp` | [File:Aa walking crampons.jpg](https://commons.wikimedia.org/wiki/File:Aa_walking_crampons.jpg) | Anthony Appleyard | Public domain | 2009-12-26 | 1600×1200 | Article 5 — four-point walking crampons |
+| 72 | `gear-bukhansan-winter-hikers.webp` | [File:Bukhansan Rock.jpg](https://commons.wikimedia.org/wiki/File:Bukhansan_Rock.jpg) | Lcarrion88 | CC BY-SA 4.0 | 2017-01-21 | 1200×1600 | Article 5 — winter hikers, Bukhansan |
+| 73 | `gear-bukhansan-winter-trail.webp` | [File:Bukhansan Trail.jpg](https://commons.wikimedia.org/wiki/File:Bukhansan_Trail.jpg) | Lcarrion88 | CC BY-SA 4.0 | 2017-01-21 | 1200×1600 | Article 5 — snowy trail, Bukhansan |
+| 74 | `gear-jeju-trail-sign.webp` | [File:Sanbangsan - Yongmeori Geopark trail sign Jeju.jpg](https://commons.wikimedia.org/wiki/File:Sanbangsan_-_Yongmeori_Geopark_trail_sign_Jeju.jpg) | Sgroey | CC BY-SA 4.0 | 2024-08-25 | 1200×1600 | Article 5 — Jeju Trail signpost, Sanbangsan |
+| 75 | `gear-rescue-119-helicopter.webp` | [File:중앙119구조본부 소방헬기 소방공무원 구조 활동 DSC 1380.jpg](https://commons.wikimedia.org/wiki/File:%EC%A4%91%EC%95%99119%EA%B5%AC%EC%A1%B0%EB%B3%B8%EB%B6%80_%EC%86%8C%EB%B0%A9%ED%97%AC%EA%B8%B0_%EC%86%8C%EB%B0%A9%EA%B3%B5%EB%AC%B4%EC%9B%90_%EA%B5%AC%EC%A1%B0_%ED%99%9C%EB%8F%99_DSC_1380.jpg) | National 119 Rescue Headquarters | CC0 | 2016-11-25 | 1600×1065 | Article 5 — 119 rescue helicopter hoist |
+| 76 | `gear-wild-boar.webp` | [File:Wild Boar - Sus scrofa (30916987818).jpg](https://commons.wikimedia.org/wiki/File:Wild_Boar_-_Sus_scrofa_(30916987818).jpg) | Björn S… | CC BY-SA 2.0 | 2018-08-11 | 1600×1067 | Article 5 — wild boar on a path |
+| 77 | `gear-asian-hornet.webp` | [File:Vespa mandarinia japonica.jpg](https://commons.wikimedia.org/wiki/File:Vespa_mandarinia_japonica.jpg) | Michael J. Trout | CC BY-SA 4.0 | 2016-10-31 | 1600×1200 | Article 5 — Asian giant hornets |
+| 78 | `gear-korean-viper.webp` | [File:Mamushi in Korea.jpg](https://commons.wikimedia.org/wiki/File:Mamushi_in_Korea.jpg) | Korean National Institute of Biological Resources | KOGL Type 1 | n.d. | 1600×1200 | Article 5 — Korean viper (Gloydius brevicaudus) |
+| 79 | `gear-longhorned-tick.webp` | [File:Longhorned tick (Haemaphysalis longicornis).png](https://commons.wikimedia.org/wiki/File:Longhorned_tick_(Haemaphysalis_longicornis).png) | James Gathany | Public domain | 2018 | 1600×1143 | Article 5 — longhorned tick (SFTS vector) |
 
 ## Licence notes
 

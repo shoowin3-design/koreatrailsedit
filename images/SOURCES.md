@@ -90,3 +90,22 @@ See [../ASSET_CREDITS.md](../ASSET_CREDITS.md) for the full credit table (photog
 
 Files marked “spare / gallery” in ASSET_CREDITS.md are reserve images kept for future articles and swaps; they are not embedded in the first four articles.
 
+## Article 5 — Korea Hiking Gear, Safety & Emergency Guide (`gear-*`)
+
+| File | Source page (Wikimedia Commons) | Author | Licence |
+| --- | --- | --- | --- |
+| `gear-microspikes-boots.webp` | [File:Microspikes shown on hiking boots for traction on snow.jpg](https://commons.wikimedia.org/wiki/File:Microspikes_shown_on_hiking_boots_for_traction_on_snow.jpg) | HopsonRoad | CC BY-SA 4.0 |
+| `gear-seorak-stairs.webp` | [File:Trail in Seoraksan National Park 1.jpg](https://commons.wikimedia.org/wiki/File:Trail_in_Seoraksan_National_Park_1.jpg) | Christophe95 | CC BY-SA 4.0 |
+| `gear-bukhansan-granite.webp` | [File:Korean Billy Goats.jpg](https://commons.wikimedia.org/wiki/File:Korean_Billy_Goats.jpg) | The Lord Byron | CC BY-SA 3.0 |
+| `gear-hiking-boots-rock.webp` | [File:Hiking Gear Cypress Falls (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Hiking_Gear_Cypress_Falls_(Unsplash).jpg) | Andrew Ly nineteen | CC0 |
+| `gear-crampons-steel-boot.webp` | [File:Mointain Boot with Crampons.jpg](https://commons.wikimedia.org/wiki/File:Mointain_Boot_with_Crampons.jpg) | Johnny.m76 | CC BY-SA 3.0 |
+| `gear-walking-crampons.webp` | [File:Aa walking crampons.jpg](https://commons.wikimedia.org/wiki/File:Aa_walking_crampons.jpg) | Anthony Appleyard | Public domain |
+| `gear-bukhansan-winter-hikers.webp` | [File:Bukhansan Rock.jpg](https://commons.wikimedia.org/wiki/File:Bukhansan_Rock.jpg) | Lcarrion88 | CC BY-SA 4.0 |
+| `gear-bukhansan-winter-trail.webp` | [File:Bukhansan Trail.jpg](https://commons.wikimedia.org/wiki/File:Bukhansan_Trail.jpg) | Lcarrion88 | CC BY-SA 4.0 |
+| `gear-jeju-trail-sign.webp` | [File:Sanbangsan - Yongmeori Geopark trail sign Jeju.jpg](https://commons.wikimedia.org/wiki/File:Sanbangsan_-_Yongmeori_Geopark_trail_sign_Jeju.jpg) | Sgroey | CC BY-SA 4.0 |
+| `gear-rescue-119-helicopter.webp` | [File:중앙119구조본부 소방헬기 소방공무원 구조 활동 DSC 1380.jpg](https://commons.wikimedia.org/wiki/File:%EC%A4%91%EC%95%99119%EA%B5%AC%EC%A1%B0%EB%B3%B8%EB%B6%80_%EC%86%8C%EB%B0%A9%ED%97%AC%EA%B8%B0_%EC%86%8C%EB%B0%A9%EA%B3%B5%EB%AC%B4%EC%9B%90_%EA%B5%AC%EC%A1%B0_%ED%99%9C%EB%8F%99_DSC_1380.jpg) | National 119 Rescue Headquarters | CC0 |
+| `gear-wild-boar.webp` | [File:Wild Boar - Sus scrofa (30916987818).jpg](https://commons.wikimedia.org/wiki/File:Wild_Boar_-_Sus_scrofa_(30916987818).jpg) | Björn S… | CC BY-SA 2.0 |
+| `gear-asian-hornet.webp` | [File:Vespa mandarinia japonica.jpg](https://commons.wikimedia.org/wiki/File:Vespa_mandarinia_japonica.jpg) | Michael J. Trout | CC BY-SA 4.0 |
+| `gear-korean-viper.webp` | [File:Mamushi in Korea.jpg](https://commons.wikimedia.org/wiki/File:Mamushi_in_Korea.jpg) | Korean National Institute of Biological Resources | KOGL Type 1 |
+| `gear-longhorned-tick.webp` | [File:Longhorned tick (Haemaphysalis longicornis).png](https://commons.wikimedia.org/wiki/File:Longhorned_tick_(Haemaphysalis_longicornis).png) | James Gathany | Public domain |
+
