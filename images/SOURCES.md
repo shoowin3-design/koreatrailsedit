@@ -109,3 +109,17 @@ Files marked “spare / gallery” in ASSET_CREDITS.md are reserve images kept f
 | `gear-korean-viper.webp` | [File:Mamushi in Korea.jpg](https://commons.wikimedia.org/wiki/File:Mamushi_in_Korea.jpg) | Korean National Institute of Biological Resources | KOGL Type 1 |
 | `gear-longhorned-tick.webp` | [File:Longhorned tick (Haemaphysalis longicornis).png](https://commons.wikimedia.org/wiki/File:Longhorned_tick_(Haemaphysalis_longicornis).png) | James Gathany | Public domain |
 
+## Article 6 — Beyond Bukhansan: Dobongsan, Gwanaksan, Bugaksan & Seoul City Wall Trails Compared (`gwanaksan-*`, `dobongsan-*`, `bugaksan-*`, `yongmasan-*`)
+
+| File | Source page (Wikimedia Commons) | Author | Licence |
+| --- | --- | --- | --- |
+| `gwanaksan-yeonjuam.webp` | [File:Yeonjuam hermitage.jpg](https://commons.wikimedia.org/wiki/File:Yeonjuam_hermitage.jpg) | Guillaume 1995 | CC BY-SA 4.0 |
+| `dobongsan-seoninbong.webp` | [File:East face of Seoninbong Peak, Dobongsan.JPG](https://commons.wikimedia.org/wiki/File:East_face_of_Seoninbong_Peak,_Dobongsan.JPG) | Kellnerp | CC BY-SA 3.0 |
+| `dobongsan-sinseondae.webp` | [File:도봉산 신선대 - panoramio.jpg](https://commons.wikimedia.org/wiki/File:%EB%8F%84%EB%B4%89%EC%82%B0_%EC%8B%A0%EC%84%A0%EB%8C%80_-_panoramio.jpg) | 冥想 | CC BY 3.0 |
+| `dobongsan-sinseondae-climb.webp` | [File:도봉산 신선대로 오르는 길 - panoramio.jpg](https://commons.wikimedia.org/wiki/File:%EB%8F%84%EB%B4%89%EC%82%B0_%EC%8B%A0%EC%84%A0%EB%8C%80%EB%A1%9C_%EC%98%A4%EB%A5%B4%EB%8A%94_%EA%B8%B8_-_panoramio.jpg) | 冥想 | CC BY 3.0 |
+| `dobongsan-cheonchuksa.webp` | [File:Korea-Seoul-Cheonchuksa-01.jpg](https://commons.wikimedia.org/wiki/File:Korea-Seoul-Cheonchuksa-01.jpg) | taylorandayumi | CC BY 2.0 |
+| `gwanaksan-entrance.webp` | [File:20201006 관악산입구.jpg](https://commons.wikimedia.org/wiki/File:20201006_%EA%B4%80%EC%95%85%EC%82%B0%EC%9E%85%EA%B5%AC.jpg) | Kth696586 | CC BY-SA 4.0 |
+| `gwanaksan-ridge-climb.webp` | [File:관악산 등반 - panoramio.jpg](https://commons.wikimedia.org/wiki/File:%EA%B4%80%EC%95%85%EC%82%B0_%EB%93%B1%EB%B0%98_-_panoramio.jpg) | 冥想 | CC BY 3.0 |
+| `bugaksan-new-trail-2026.webp` | [File:20261128 새로 개통한 북악산 등산길.jpg](https://commons.wikimedia.org/wiki/File:20261128_%EC%83%88%EB%A1%9C_%EA%B0%9C%ED%86%B5%ED%95%9C_%EB%B6%81%EC%95%85%EC%82%B0_%EB%93%B1%EC%82%B0%EA%B8%B8.jpg) | NZ 토끼들 | CC BY-SA 4.0 |
+| `bugaksan-sukjeongmun-wall.webp` | [File:KOCIS Korea Seoul Fortress Trail 04 (11063519885).jpg](https://commons.wikimedia.org/wiki/File:KOCIS_Korea_Seoul_Fortress_Trail_04_(11063519885).jpg) | Korea.net / Korean Culture and Information Service (Jeon Han) | CC BY-SA 2.0 |
+| `yongmasan-autumn.webp` | [File:Yongmasan (용마산) Peak 01.JPG](https://commons.wikimedia.org/wiki/File:Yongmasan_(%EC%9A%A9%EB%A7%88%EC%82%B0)_Peak_01.JPG) | Kellnerp | CC BY-SA 3.0 |

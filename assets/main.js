@@ -82,6 +82,20 @@
       date: '2026-12-27T21:30:00+09:00',
       displayDate: '27 December 2026',
       readTime: '30 min read'
+    },
+    {
+      slug: 'dobongsan-gwanaksan-bugaksan-seoul-hikes-guide.html',
+      category: 'seoul-hikes',
+      categoryLabel: 'Seoul Hikes',
+      kicker: 'Seoul · Three mountains beyond Bukhansan',
+      title: 'Beyond Bukhansan: Dobongsan, Gwanaksan, Bugaksan & Seoul City Wall Trails Compared',
+      shortTitle: 'Beyond Bukhansan: Dobongsan, Gwanaksan, Bugaksan & the city wall',
+      excerpt: 'Dobongsan’s granite spires, Gwanaksan’s ridge and Yeonjudae, and Bugaksan’s Hanyangdoseong city wall compared — official course times, 2026 entry cut-offs, the new Bugaksan trail opened in October 2026, Gwanaksan’s crowd and repair year, and the Yongmasan–Achasan and Suraksan–Buramsan ridge links.',
+      image: 'images/gwanaksan-yeonjuam.webp',
+      imageAlt: 'The cliff-top hermitage of Yeonjudae on Gwanaksan, a small hall on a stone terrace above a granite precipice with Seoul behind',
+      date: '2026-12-28T21:30:00+09:00',
+      displayDate: '28 December 2026',
+      readTime: '32 min read'
     }
   ];
 

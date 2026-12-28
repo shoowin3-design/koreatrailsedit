@@ -2,7 +2,7 @@
 
 All photographs in `sites/korea-trails-edit/images/` are real photographs downloaded from Wikimedia Commons and converted to WebP (longest side 1,600 px, quality 80). No AI-generated images, no watermarks, no third-party blog photos, no duplicate files.
 
-Every photo is used under the licence shown below. CC BY and CC BY-SA images are resized adaptations and remain under the same licence as the original; KOGL (Korea Open Government Licence) images are credited as required. Author names are as recorded on the Commons file page. Checked 27 December 2026.
+Every photo is used under the licence shown below. CC BY and CC BY-SA images are resized adaptations and remain under the same licence as the original; KOGL (Korea Open Government Licence) images are credited as required. Author names are as recorded on the Commons file page. Checked 28 December 2026.
 
 | # | File | Commons source | Author | Licence | Date | Size (WebP) | Where used |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -85,6 +85,16 @@ Every photo is used under the licence shown below. CC BY and CC BY-SA images are
 | 77 | `gear-asian-hornet.webp` | [File:Vespa mandarinia japonica.jpg](https://commons.wikimedia.org/wiki/File:Vespa_mandarinia_japonica.jpg) | Michael J. Trout | CC BY-SA 4.0 | 2016-10-31 | 1600×1200 | Article 5 — Asian giant hornets |
 | 78 | `gear-korean-viper.webp` | [File:Mamushi in Korea.jpg](https://commons.wikimedia.org/wiki/File:Mamushi_in_Korea.jpg) | Korean National Institute of Biological Resources | KOGL Type 1 | n.d. | 1600×1200 | Article 5 — Korean viper (Gloydius brevicaudus) |
 | 79 | `gear-longhorned-tick.webp` | [File:Longhorned tick (Haemaphysalis longicornis).png](https://commons.wikimedia.org/wiki/File:Longhorned_tick_(Haemaphysalis_longicornis).png) | James Gathany | Public domain | 2018 | 1600×1143 | Article 5 — longhorned tick (SFTS vector) |
+| 80 | `gwanaksan-yeonjuam.webp` | [File:Yeonjuam hermitage.jpg](https://commons.wikimedia.org/wiki/File:Yeonjuam_hermitage.jpg) | Guillaume 1995 | CC BY-SA 4.0 | 2017-02-18 | 1600×1052 | Article 6 — cover (Yeonjudae hermitage, Gwanaksan) |
+| 81 | `dobongsan-seoninbong.webp` | [File:East face of Seoninbong Peak, Dobongsan.JPG](https://commons.wikimedia.org/wiki/File:East_face_of_Seoninbong_Peak,_Dobongsan.JPG) | Kellnerp | CC BY-SA 3.0 | 2013-11-16 | 1600×1065 | Article 6 — east face of Seoninbong, Dobongsan |
+| 82 | `dobongsan-sinseondae.webp` | [File:도봉산 신선대 - panoramio.jpg](https://commons.wikimedia.org/wiki/File:%EB%8F%84%EB%B4%89%EC%82%B0_%EC%8B%A0%EC%84%A0%EB%8C%80_-_panoramio.jpg) | 冥想 | CC BY 3.0 | 2008-07-12 | 1600×1200 | Article 6 — Sinseondae, Dobongsan |
+| 83 | `dobongsan-sinseondae-climb.webp` | [File:도봉산 신선대로 오르는 길 - panoramio.jpg](https://commons.wikimedia.org/wiki/File:%EB%8F%84%EB%B4%89%EC%82%B0_%EC%8B%A0%EC%84%A0%EB%8C%80%EB%A1%9C_%EC%98%A4%EB%A5%B4%EB%8A%94_%EA%B8%B8_-_panoramio.jpg) | 冥想 | CC BY 3.0 | 2008-07-12 | 1600×1200 | Article 6 — final climb to Sinseondae |
+| 84 | `dobongsan-cheonchuksa.webp` | [File:Korea-Seoul-Cheonchuksa-01.jpg](https://commons.wikimedia.org/wiki/File:Korea-Seoul-Cheonchuksa-01.jpg) | taylorandayumi | CC BY 2.0 | 2008-04-24 | 1600×2133 | Article 6 — Cheonchuksa temple, Dobongsan |
+| 85 | `gwanaksan-entrance.webp` | [File:20201006 관악산입구.jpg](https://commons.wikimedia.org/wiki/File:20201006_%EA%B4%80%EC%95%85%EC%82%B0%EC%9E%85%EA%B5%AC.jpg) | Kth696586 | CC BY-SA 4.0 | 2020-10-06 | 1600×1200 | Article 6 — Gwanaksan Park gate |
+| 86 | `gwanaksan-ridge-climb.webp` | [File:관악산 등반 - panoramio.jpg](https://commons.wikimedia.org/wiki/File:%EA%B4%80%EC%95%85%EC%82%B0_%EB%93%B1%EB%B0%98_-_panoramio.jpg) | 冥想 | CC BY 3.0 | 2008-07-27 | 1600×1200 | Article 6 — fixed rope on the Gwanaksan ridge |
+| 87 | `bugaksan-new-trail-2026.webp` | [File:20261128 새로 개통한 북악산 등산길.jpg](https://commons.wikimedia.org/wiki/File:20261128_%EC%83%88%EB%A1%9C_%EA%B0%9C%ED%86%B5%ED%95%9C_%EB%B6%81%EC%95%85%EC%82%B0_%EB%93%B1%EC%82%B0%EA%B8%B8.jpg) | NZ 토끼들 | CC BY-SA 4.0 | 2026-11-28 | 1600×748 | Article 6 — new Bugaksan southwest flank trail (Nov 2026) |
+| 88 | `bugaksan-sukjeongmun-wall.webp` | [File:KOCIS Korea Seoul Fortress Trail 04 (11063519885).jpg](https://commons.wikimedia.org/wiki/File:KOCIS_Korea_Seoul_Fortress_Trail_04_(11063519885).jpg) | Korea.net / Korean Culture and Information Service (Jeon Han) | CC BY-SA 2.0 | 2013-11-26 | 1600×1012 | Article 6 — Sukjeongmun gate, Hanyangdoseong |
+| 89 | `yongmasan-autumn.webp` | [File:Yongmasan (용마산) Peak 01.JPG](https://commons.wikimedia.org/wiki/File:Yongmasan_(%EC%9A%A9%EB%A7%88%EC%82%B0)_Peak_01.JPG) | Kellnerp | CC BY-SA 3.0 | 2013-10-26 | 1600×1065 | Article 6 — Yongmasan summit in autumn |
 
 ## Licence notes
 
