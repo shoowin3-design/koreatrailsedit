@@ -96,6 +96,20 @@
       date: '2026-12-28T21:30:00+09:00',
       displayDate: '28 December 2026',
       readTime: '32 min read'
+    },
+    {
+      slug: 'seoraksan-jirisan-hallasan-compared-guide.html',
+      category: 'national-parks',
+      categoryLabel: 'National Parks',
+      kicker: 'National Parks · Korea’s three highest mountains',
+      title: 'Seoraksan, Jirisan & Hallasan Compared: Choosing Korea’s Big Three Mountains',
+      shortTitle: 'Seoraksan, Jirisan & Hallasan compared',
+      excerpt: 'Seoraksan’s 1,708 m Daecheongbong, Jirisan’s 1,915 m Cheonwangbong and Hallasan’s 1,947 m Baengnokdam compared — official route times, 2026 entry cut-offs, shelter lotteries, Hallasan’s summit booking, and the buses and trains that reach each trailhead.',
+      image: 'images/hallasan-crater-close.webp',
+      imageAlt: 'The snow-covered crater of Baengnokdam at the summit of Hallasan under a deep blue winter sky',
+      date: '2026-12-29T21:30:00+09:00',
+      displayDate: '29 December 2026',
+      readTime: '28 min read'
     }
   ];
 

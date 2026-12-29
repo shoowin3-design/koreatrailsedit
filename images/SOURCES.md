@@ -123,3 +123,18 @@ Files marked “spare / gallery” in ASSET_CREDITS.md are reserve images kept f
 | `bugaksan-new-trail-2026.webp` | [File:20261128 새로 개통한 북악산 등산길.jpg](https://commons.wikimedia.org/wiki/File:20261128_%EC%83%88%EB%A1%9C_%EA%B0%9C%ED%86%B5%ED%95%9C_%EB%B6%81%EC%95%85%EC%82%B0_%EB%93%B1%EC%82%B0%EA%B8%B8.jpg) | NZ 토끼들 | CC BY-SA 4.0 |
 | `bugaksan-sukjeongmun-wall.webp` | [File:KOCIS Korea Seoul Fortress Trail 04 (11063519885).jpg](https://commons.wikimedia.org/wiki/File:KOCIS_Korea_Seoul_Fortress_Trail_04_(11063519885).jpg) | Korea.net / Korean Culture and Information Service (Jeon Han) | CC BY-SA 2.0 |
 | `yongmasan-autumn.webp` | [File:Yongmasan (용마산) Peak 01.JPG](https://commons.wikimedia.org/wiki/File:Yongmasan_(%EC%9A%A9%EB%A7%88%EC%82%B0)_Peak_01.JPG) | Kellnerp | CC BY-SA 3.0 |
+
+## Article 7 — Seoraksan, Jirisan & Hallasan Compared (`seoraksan-*`, `jirisan-*`, `hallasan-*` spares now used; no overlap with Articles 1–6)
+
+| File | Source page (Wikimedia Commons) | Author | Licence |
+| --- | --- | --- | --- |
+| `seoraksan-heights.webp` | [File:Heights of Seoraksan.jpg](https://commons.wikimedia.org/wiki/File:Heights_of_Seoraksan.jpg) | Oliver.C.Cartwright | CC BY-SA 4.0 |
+| `seoraksan-ulsanbawi.webp` | [File:Ulsanbawi Seoraksan National Park.jpg](https://commons.wikimedia.org/wiki/File:Ulsanbawi_Seoraksan_National_Park.jpg) | kallerna | CC BY-SA 4.0 |
+| `seoraksan-autumn.webp` | [File:Seoraksan in the Fall 1- 설악산 단풍.jpg](https://commons.wikimedia.org/wiki/File:Seoraksan_in_the_Fall_1-_설악산_단풍.jpg) | Joycekim77 | CC BY-SA 3.0 |
+| `jirisan-ridge.webp` | [File:Jirisan Landscape.jpg](https://commons.wikimedia.org/wiki/File:Jirisan_Landscape.jpg) | Olga Lipunova | CC BY-SA 3.0 |
+| `jirisan-winter.webp` | [File:Hiking Jirisan in the Winter.jpg](https://commons.wikimedia.org/wiki/File:Hiking_Jirisan_in_the_Winter.jpg) | Lcarrion88 | CC BY-SA 3.0 |
+| `jirisan-spring.webp` | [File:Jirisan in spring.jpg](https://commons.wikimedia.org/wiki/File:Jirisan_in_spring.jpg) | Olga Lipunova | CC BY-SA 3.0 |
+| `hallasan-crater-close.webp` | [File:Baegnokdam crater (2025-01) 1.jpg](https://commons.wikimedia.org/wiki/File:Baegnokdam_crater_%282025-01%29_1.jpg) | Sadopaul | CC BY 4.0 |
+| `hallasan-samgakbong.webp` | [File:Samgakbong (2025-01).jpg](https://commons.wikimedia.org/wiki/File:Samgakbong_%282025-01%29.jpg) | Sadopaul | CC BY 4.0 |
+| `hallasan-samgakbong-shelter.webp` | [File:Samgakbong shelter (2025-01).jpg](https://commons.wikimedia.org/wiki/File:Samgakbong_shelter_%282025-01%29.jpg) | Sadopaul | CC BY 4.0 |
+| `hallasan-slope.webp` | [File:Hallasan slope (2025-01).jpg](https://commons.wikimedia.org/wiki/File:Hallasan_slope_%282025-01%29.jpg) | Sadopaul | CC BY 4.0 |
