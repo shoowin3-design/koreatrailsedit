@@ -110,6 +110,20 @@
       date: '2026-12-29T21:30:00+09:00',
       displayDate: '29 December 2026',
       readTime: '28 min read'
+    },
+    {
+      slug: 'namparang-seohaerang-dmz-jirisan-dullegil-guide.html',
+      category: 'dulle-gil',
+      categoryLabel: 'Dulle-gil & City Walls',
+      kicker: 'Dulle-gil · The other three sides',
+      title: 'Korea’s Long-Distance Trails Compared: Namparang-gil, Seohaerang-gil, DMZ Peace Trail & Jirisan Dulle-gil',
+      shortTitle: 'Namparang-gil, Seohaerang-gil, DMZ & Jirisan Dulle-gil compared',
+      excerpt: 'The other three sides of the Korea Dulle-gil — Namparang-gil’s 90 south-coast courses, Seohaerang-gil’s 1,800 km of tidal west coast and the DMZ Peace Trail’s border routes — plus Jirisan Dulle-gil’s 21-section forest loop, with 2026–27 bookings, tides, transit, stamps and closures.',
+      image: 'images/namparang-oryukdo.webp',
+      imageAlt: 'The glass skywalk of Oryukdo Sunrise Park in Busan extending over the open sea under a blue sky',
+      date: '2027-01-01T21:30:00+09:00',
+      displayDate: '1 January 2027',
+      readTime: '31 min read'
     }
   ];
 

@@ -2,7 +2,7 @@
 
 All photographs in `sites/korea-trails-edit/images/` are real photographs downloaded from Wikimedia Commons and converted to WebP (longest side 1,600 px, quality 80). No AI-generated images, no watermarks, no third-party blog photos, no duplicate files.
 
-Every photo is used under the licence shown below. CC BY and CC BY-SA images are resized adaptations and remain under the same licence as the original; KOGL (Korea Open Government Licence) images are credited as required. Author names are as recorded on the Commons file page. Checked 29 December 2026.
+Every photo is used under the licence shown below. CC BY and CC BY-SA images are resized adaptations and remain under the same licence as the original; KOGL (Korea Open Government Licence) images are credited as required. Author names are as recorded on the Commons file page. Checked 1 January 2027.
 
 | # | File | Commons source | Author | Licence | Date | Size (WebP) | Where used |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -95,12 +95,22 @@ Every photo is used under the licence shown below. CC BY and CC BY-SA images are
 | 87 | `bugaksan-new-trail-2026.webp` | [File:20261128 새로 개통한 북악산 등산길.jpg](https://commons.wikimedia.org/wiki/File:20261128_%EC%83%88%EB%A1%9C_%EA%B0%9C%ED%86%B5%ED%95%9C_%EB%B6%81%EC%95%85%EC%82%B0_%EB%93%B1%EC%82%B0%EA%B8%B8.jpg) | NZ 토끼들 | CC BY-SA 4.0 | 2026-11-28 | 1600×748 | Article 6 — new Bugaksan southwest flank trail (Nov 2026) |
 | 88 | `bugaksan-sukjeongmun-wall.webp` | [File:KOCIS Korea Seoul Fortress Trail 04 (11063519885).jpg](https://commons.wikimedia.org/wiki/File:KOCIS_Korea_Seoul_Fortress_Trail_04_(11063519885).jpg) | Korea.net / Korean Culture and Information Service (Jeon Han) | CC BY-SA 2.0 | 2013-11-26 | 1600×1012 | Article 6 — Sukjeongmun gate, Hanyangdoseong |
 | 89 | `yongmasan-autumn.webp` | [File:Yongmasan (용마산) Peak 01.JPG](https://commons.wikimedia.org/wiki/File:Yongmasan_(%EC%9A%A9%EB%A7%88%EC%82%B0)_Peak_01.JPG) | Kellnerp | CC BY-SA 3.0 | 2013-10-26 | 1600×1065 | Article 6 — Yongmasan summit in autumn |
+| 90 | `namparang-oryukdo.webp` | [File:Oryukdo, Busan, South Korea 01.jpg](https://commons.wikimedia.org/wiki/File:Oryukdo,_Busan,_South_Korea_01.jpg) | Busan Metropolitan City (부산광역시) | KOGL Type 1 | 2023-07-06 | 1600×1067 | Article 8 — cover (Oryukdo Skywalk, start of Namparang-gil course 1) |
+| 91 | `namparang-hadong-songnim.webp` | [File:하동 송림 ( 3 ).jpg](https://commons.wikimedia.org/wiki/File:%ED%95%98%EB%8F%99_%EC%86%A1%EB%A6%BC_(_3_).jpg) | 최옥석 (Choi Ok-seok) | CC BY-SA 4.0 | 2018-05-22 | 1600×1052 | Article 8 — Hadong pine forest, Seomjin River (Namparang-gil 47–48) |
+| 92 | `namparang-tongyeong-sea.webp` | [File:통영 바다.jpg](https://commons.wikimedia.org/wiki/File:%ED%86%B5%EC%98%81_%EB%B0%94%EB%8B%A4.jpg) | Parkhyunsang | CC BY-SA 3.0 | 2015-10-12 | 1600×1200 | Article 8 — sunset over the sea at Tongyeong (Namparang-gil) |
+| 93 | `seohaerang-daebudo-sunset.webp` | [File:낙조전망대.jpg](https://commons.wikimedia.org/wiki/File:%EB%82%99%EC%A1%B0%EC%A0%84%EB%A7%9D%EB%8C%80.jpg) | 낭만고래 (Nangmangorae) | CC BY-SA 4.0 | 2019-04-04 | 1600×1044 | Article 8 — Gubongdo Sunset Observatory, Daebudo (Seohaerang-gil 91) |
+| 94 | `seohaerang-sinan-salt.webp` | [File:Salt evaporation fields in Sinan, Jeollanam-do, South Korea(1).jpg](https://commons.wikimedia.org/wiki/File:Salt_evaporation_fields_in_Sinan,_Jeollanam-do,_South_Korea(1).jpg) | Mar del Este | CC BY-SA 4.0 | 2015-05-17 | 1600×900 | Article 8 — salt evaporation ponds, Sinan (Seohaerang-gil 26–30) |
+| 95 | `dmz-peace-trail-goseong.webp` | [File:DMZ Peace Trail 02 (46948107464).jpg](https://commons.wikimedia.org/wiki/File:DMZ_Peace_Trail_02_(46948107464).jpg) | Republic of Korea (Korea.net; photographer Kim Youngdeok) | CC BY-SA 2.0 | 2019-04-26 | 1600×877 | Article 8 — DMZ Peace Trail theme tour, Goseong |
+| 96 | `dmz-hwacheon-peace-dam.webp` | [File:Peace Dam.jpg](https://commons.wikimedia.org/wiki/File:Peace_Dam.jpg) | Baeksu | CC BY-SA 3.0 | 2008-11-08 | 1600×1200 | Article 8 — Peace Dam, Hwacheon (DMZ Peace Trail 23) |
+| 97 | `dmz-paju-imjingak.webp` | [File:Imjingak Park, DMZ, South Korea 02.jpg](https://commons.wikimedia.org/wiki/File:Imjingak_Park,_DMZ,_South_Korea_02.jpg) | De-Shao Liu (Terry850324) | CC BY-SA 4.0 | 2018-09-04 | 1600×1067 | Article 8 — Imjingak sign, Paju (DMZ Peace Trail 8) |
+| 98 | `jirisan-dullegil-hwagae-cherry.webp` | [File:Hwagae Cherry Blossoms Festival 001.JPG](https://commons.wikimedia.org/wiki/File:Hwagae_Cherry_Blossoms_Festival_001.JPG) | Piotrus | CC BY-SA 3.0 | 2013-04-07 | 1600×1200 | Article 8 — Hwagaecheon cherry blossom, Hadong (Jirisan Dulle-gil 5–7) |
+| 99 | `jirisan-dullegil-suhan-tree.webp` | [File:Dangsan-namu-suhan-village-korea PML9647.jpg](https://commons.wikimedia.org/wiki/File:Dangsan-namu-suhan-village-korea_PML9647.jpg) | Pmlydon | CC BY-SA 4.0 | 2020-10-29 | 1280×912 | Article 8 — dangsan tree, Suhan village, Gurye (Jirisan Dulle-gil 10) |
 
 ## Licence notes
 
 - **CC0 / public domain** — no attribution required; we credit the photographer as a courtesy.
 - **CC BY 2.0 / 2.5 / 3.0 / 4.0** — reuse allowed with attribution to the author and licence, and an indication of changes (resizing, WebP conversion).
 - **CC BY-SA 2.5 / 3.0 / 4.0** — reuse allowed under the same licence with attribution; adaptations (resized WebP) are shared under the same licence.
-- **KOGL Type 1** (Seoul Tourism Archive) — Korea Open Government Licence Type 1: free use including commercial, with source attribution.
+- **KOGL Type 1** (Seoul Tourism Archive; Busan Metropolitan City) — Korea Open Government Licence Type 1: free use including commercial, with source attribution.
 - **KOGL Type 0** (Jeju Special Self-Governing Province) — free use, attribution recommended.
 

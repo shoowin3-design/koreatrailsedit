@@ -138,3 +138,18 @@ Files marked “spare / gallery” in ASSET_CREDITS.md are reserve images kept f
 | `hallasan-samgakbong.webp` | [File:Samgakbong (2025-01).jpg](https://commons.wikimedia.org/wiki/File:Samgakbong_%282025-01%29.jpg) | Sadopaul | CC BY 4.0 |
 | `hallasan-samgakbong-shelter.webp` | [File:Samgakbong shelter (2025-01).jpg](https://commons.wikimedia.org/wiki/File:Samgakbong_shelter_%282025-01%29.jpg) | Sadopaul | CC BY 4.0 |
 | `hallasan-slope.webp` | [File:Hallasan slope (2025-01).jpg](https://commons.wikimedia.org/wiki/File:Hallasan_slope_%282025-01%29.jpg) | Sadopaul | CC BY 4.0 |
+
+## Article 8 — Korea’s Long-Distance Trails Compared: Namparang-gil, Seohaerang-gil, DMZ Peace Trail & Jirisan Dulle-gil (`namparang-*`, `seohaerang-*`, `dmz-*`, `jirisan-dullegil-*`; no overlap with Articles 1–7)
+
+| File | Source page (Wikimedia Commons) | Author | Licence |
+| --- | --- | --- | --- |
+| `namparang-oryukdo.webp` | [File:Oryukdo, Busan, South Korea 01.jpg](https://commons.wikimedia.org/wiki/File:Oryukdo,_Busan,_South_Korea_01.jpg) | Busan Metropolitan City (부산광역시) | KOGL Type 1 |
+| `namparang-hadong-songnim.webp` | [File:하동 송림 ( 3 ).jpg](https://commons.wikimedia.org/wiki/File:%ED%95%98%EB%8F%99_%EC%86%A1%EB%A6%BC_(_3_).jpg) | 최옥석 (Choi Ok-seok) | CC BY-SA 4.0 |
+| `namparang-tongyeong-sea.webp` | [File:통영 바다.jpg](https://commons.wikimedia.org/wiki/File:%ED%86%B5%EC%98%81_%EB%B0%94%EB%8B%A4.jpg) | Parkhyunsang | CC BY-SA 3.0 |
+| `seohaerang-daebudo-sunset.webp` | [File:낙조전망대.jpg](https://commons.wikimedia.org/wiki/File:%EB%82%99%EC%A1%B0%EC%A0%84%EB%A7%9D%EB%8C%80.jpg) | 낭만고래 (Nangmangorae) | CC BY-SA 4.0 |
+| `seohaerang-sinan-salt.webp` | [File:Salt evaporation fields in Sinan, Jeollanam-do, South Korea(1).jpg](https://commons.wikimedia.org/wiki/File:Salt_evaporation_fields_in_Sinan,_Jeollanam-do,_South_Korea(1).jpg) | Mar del Este | CC BY-SA 4.0 |
+| `dmz-peace-trail-goseong.webp` | [File:DMZ Peace Trail 02 (46948107464).jpg](https://commons.wikimedia.org/wiki/File:DMZ_Peace_Trail_02_(46948107464).jpg) | Republic of Korea (Korea.net; photographer Kim Youngdeok) | CC BY-SA 2.0 |
+| `dmz-hwacheon-peace-dam.webp` | [File:Peace Dam.jpg](https://commons.wikimedia.org/wiki/File:Peace_Dam.jpg) | Baeksu | CC BY-SA 3.0 |
+| `dmz-paju-imjingak.webp` | [File:Imjingak Park, DMZ, South Korea 02.jpg](https://commons.wikimedia.org/wiki/File:Imjingak_Park,_DMZ,_South_Korea_02.jpg) | De-Shao Liu (Terry850324) | CC BY-SA 4.0 |
+| `jirisan-dullegil-hwagae-cherry.webp` | [File:Hwagae Cherry Blossoms Festival 001.JPG](https://commons.wikimedia.org/wiki/File:Hwagae_Cherry_Blossoms_Festival_001.JPG) | Piotrus | CC BY-SA 3.0 |
+| `jirisan-dullegil-suhan-tree.webp` | [File:Dangsan-namu-suhan-village-korea PML9647.jpg](https://commons.wikimedia.org/wiki/File:Dangsan-namu-suhan-village-korea_PML9647.jpg) | Pmlydon | CC BY-SA 4.0 |
