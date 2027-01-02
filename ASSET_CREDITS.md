@@ -2,7 +2,7 @@
 
 All photographs in `sites/korea-trails-edit/images/` are real photographs downloaded from Wikimedia Commons and converted to WebP (longest side 1,600 px, quality 80). No AI-generated images, no watermarks, no third-party blog photos, no duplicate files.
 
-Every photo is used under the licence shown below. CC BY and CC BY-SA images are resized adaptations and remain under the same licence as the original; KOGL (Korea Open Government Licence) images are credited as required. Author names are as recorded on the Commons file page. Checked 1 January 2027.
+Every photo is used under the licence shown below. CC BY and CC BY-SA images are resized adaptations and remain under the same licence as the original; KOGL (Korea Open Government Licence) images are credited as required. Author names are as recorded on the Commons file page. Checked 2 January 2027.
 
 | # | File | Commons source | Author | Licence | Date | Size (WebP) | Where used |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -105,6 +105,18 @@ Every photo is used under the licence shown below. CC BY and CC BY-SA images are
 | 97 | `dmz-paju-imjingak.webp` | [File:Imjingak Park, DMZ, South Korea 02.jpg](https://commons.wikimedia.org/wiki/File:Imjingak_Park,_DMZ,_South_Korea_02.jpg) | De-Shao Liu (Terry850324) | CC BY-SA 4.0 | 2018-09-04 | 1600×1067 | Article 8 — Imjingak sign, Paju (DMZ Peace Trail 8) |
 | 98 | `jirisan-dullegil-hwagae-cherry.webp` | [File:Hwagae Cherry Blossoms Festival 001.JPG](https://commons.wikimedia.org/wiki/File:Hwagae_Cherry_Blossoms_Festival_001.JPG) | Piotrus | CC BY-SA 3.0 | 2013-04-07 | 1600×1200 | Article 8 — Hwagaecheon cherry blossom, Hadong (Jirisan Dulle-gil 5–7) |
 | 99 | `jirisan-dullegil-suhan-tree.webp` | [File:Dangsan-namu-suhan-village-korea PML9647.jpg](https://commons.wikimedia.org/wiki/File:Dangsan-namu-suhan-village-korea_PML9647.jpg) | Pmlydon | CC BY-SA 4.0 | 2020-10-29 | 1280×912 | Article 8 — dangsan tree, Suhan village, Gurye (Jirisan Dulle-gil 10) |
+| 100 | `taebaeksan-rimeridge.webp` | [File:태백산 01.jpg](https://commons.wikimedia.org/wiki/File:%ED%83%9C%EB%B0%B1%EC%82%B0_01.jpg) | 밍시기 (Mingsigi) | CC BY-SA 3.0 | 2012-03-07 | 1600×1060 | Article 9 — cover (rime on the upper ridge, Taebaeksan) |
+| 101 | `taebaeksan-janggunbong.webp` | [File:Janggunbong at Taebaeksan.jpg](https://commons.wikimedia.org/wiki/File:Janggunbong_at_Taebaeksan.jpg) | Christian Bolz | CC BY-SA 4.0 | 2015-12-26 | 900×1600 | Article 9 — Janggunbong summit marker (1,567 m), Taebaeksan |
+| 102 | `taebaeksan-snow-boardwalk.webp` | [File:Beauty of Silence.jpg](https://commons.wikimedia.org/wiki/File:Beauty_of_Silence.jpg) | Alif Arefur | CC BY-SA 3.0 | 2018-02-02 | 1600×928 | Article 9 — snowy boardwalk and rocks, Taebaeksan (cropped to remove signature) |
+| 103 | `taebaeksan-snow-festival.webp` | [File:태백산 눈축제(AMJ).jpg](https://commons.wikimedia.org/wiki/File:%ED%83%9C%EB%B0%B1%EC%82%B0_%EB%88%88%EC%B6%95%EC%A0%9C(AMJ).jpg) | 칼빈500 (Calvin500) | CC BY-SA 3.0 | 2019-02-04 | 1600×1200 | Article 9 — snow sculpture, Taebaeksan Snow Festival |
+| 104 | `deogyusan-seolcheonbong.webp` | [File:덕유산 설천봉.jpg](https://commons.wikimedia.org/wiki/File:%EB%8D%95%EC%9C%A0%EC%82%B0_%EC%84%A4%EC%B2%9C%EB%B4%89.jpg) | Mg shin | CC BY-SA 4.0 | 2017-02-13 | 1600×1067 | Article 9 — Seolcheonbong from Hyangjeokbong (gondola top), Deogyusan |
+| 105 | `deogyusan-winter-ridge.webp` | [File:덕유산에서.jpg](https://commons.wikimedia.org/wiki/File:%EB%8D%95%EC%9C%A0%EC%82%B0%EC%97%90%EC%84%9C.jpg) | Mg shin | CC BY-SA 3.0 | 2017-02-13 | 1600×1067 | Article 9 — Deogyusan ridges from Hyangjeokbong |
+| 106 | `deogyusan-winter-night.webp` | [File:덕유산의 밤.jpg](https://commons.wikimedia.org/wiki/File:%EB%8D%95%EC%9C%A0%EC%82%B0%EC%9D%98_%EB%B0%A4.jpg) | Mg shin | CC BY-SA 3.0 | 2017-01-11 | 1600×1067 | Article 9 — moonlit rime on Deogyusan |
+| 107 | `sobaeksan-snow-ridge.webp` | [File:Snow in Sobaeksan national park.jpg](https://commons.wikimedia.org/wiki/File:Snow_in_Sobaeksan_national_park.jpg) | Joone Hur | CC BY 2.0 | 2003-01-05 | 1600×1200 | Article 9 — rime-covered slope, Sobaeksan |
+| 108 | `sobaeksan-hoarfrost.webp` | [File:Hoarfrost on the tree, Sobaek Mt.jpg](https://commons.wikimedia.org/wiki/File:Hoarfrost_on_the_tree,_Sobaek_Mt.jpg) | Potoak | CC BY-SA 3.0 | 2017-12-27 | 1600×900 | Article 9 — hoarfrost on Sobaeksan ridge trees |
+| 109 | `sobaeksan-yeonhwabong-pano.webp` | [File:파노라마 연화봉 20171227 093228 Pano.jpg](https://commons.wikimedia.org/wiki/File:%ED%8C%8C%EB%85%B8%EB%9D%BC%EB%A7%88_%EC%97%B0%ED%99%94%EB%B4%89_20171227_093228_Pano.jpg) | Potoak | CC BY-SA 3.0 | 2017-12-27 | 1600×470 | Article 9 — winter panorama from Yeonhwabong, Sobaeksan |
+| 110 | `balwangsan-yongpyong-lift.webp` | [File:YongpyeongR4.jpg](https://commons.wikimedia.org/wiki/File:YongpyeongR4.jpg) | Dittwjfsdgkvkdjg | CC BY-SA 4.0 | 2023-02-14 | 1600×900 | Article 9 — chairlift in winter cloud, Yongpyong (Balwangsan base) |
+| 111 | `balwangsan-yongpyong-slopes.webp` | [File:YongpyeongSki.jpg](https://commons.wikimedia.org/wiki/File:YongpyeongSki.jpg) | Dittwjfsdgkvkdjg | CC BY-SA 4.0 | 2024-02-23 | 1600×900 | Article 9 — Mona Yongpyong base and slopes towards Balwangsan |
 
 ## Licence notes
 

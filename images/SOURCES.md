@@ -153,3 +153,20 @@ Files marked “spare / gallery” in ASSET_CREDITS.md are reserve images kept f
 | `dmz-paju-imjingak.webp` | [File:Imjingak Park, DMZ, South Korea 02.jpg](https://commons.wikimedia.org/wiki/File:Imjingak_Park,_DMZ,_South_Korea_02.jpg) | De-Shao Liu (Terry850324) | CC BY-SA 4.0 |
 | `jirisan-dullegil-hwagae-cherry.webp` | [File:Hwagae Cherry Blossoms Festival 001.JPG](https://commons.wikimedia.org/wiki/File:Hwagae_Cherry_Blossoms_Festival_001.JPG) | Piotrus | CC BY-SA 3.0 |
 | `jirisan-dullegil-suhan-tree.webp` | [File:Dangsan-namu-suhan-village-korea PML9647.jpg](https://commons.wikimedia.org/wiki/File:Dangsan-namu-suhan-village-korea_PML9647.jpg) | Pmlydon | CC BY-SA 4.0 |
+
+## Article 9 — Korea Winter Snow Hikes: Taebaeksan, Deogyusan, Sobaeksan & Balwangsan Compared (`taebaeksan-*` from this article, `deogyusan-*`, `sobaeksan-*`, `balwangsan-*`; no overlap with Articles 1–8)
+
+| File | Source page (Wikimedia Commons) | Author | Licence |
+| --- | --- | --- | --- |
+| `taebaeksan-rimeridge.webp` | [File:태백산 01.jpg](https://commons.wikimedia.org/wiki/File:%ED%83%9C%EB%B0%B1%EC%82%B0_01.jpg) | 밍시기 (Mingsigi) | CC BY-SA 3.0 |
+| `taebaeksan-janggunbong.webp` | [File:Janggunbong at Taebaeksan.jpg](https://commons.wikimedia.org/wiki/File:Janggunbong_at_Taebaeksan.jpg) | Christian Bolz | CC BY-SA 4.0 |
+| `taebaeksan-snow-boardwalk.webp` | [File:Beauty of Silence.jpg](https://commons.wikimedia.org/wiki/File:Beauty_of_Silence.jpg) | Alif Arefur | CC BY-SA 3.0 |
+| `taebaeksan-snow-festival.webp` | [File:태백산 눈축제(AMJ).jpg](https://commons.wikimedia.org/wiki/File:%ED%83%9C%EB%B0%B1%EC%82%B0_%EB%88%88%EC%B6%95%EC%A0%9C(AMJ).jpg) | 칼빈500 (Calvin500) | CC BY-SA 3.0 |
+| `deogyusan-seolcheonbong.webp` | [File:덕유산 설천봉.jpg](https://commons.wikimedia.org/wiki/File:%EB%8D%95%EC%9C%A0%EC%82%B0_%EC%84%A4%EC%B2%9C%EB%B4%89.jpg) | Mg shin | CC BY-SA 4.0 |
+| `deogyusan-winter-ridge.webp` | [File:덕유산에서.jpg](https://commons.wikimedia.org/wiki/File:%EB%8D%95%EC%9C%A0%EC%82%B0%EC%97%90%EC%84%9C.jpg) | Mg shin | CC BY-SA 3.0 |
+| `deogyusan-winter-night.webp` | [File:덕유산의 밤.jpg](https://commons.wikimedia.org/wiki/File:%EB%8D%95%EC%9C%A0%EC%82%B0%EC%9D%98_%EB%B0%A4.jpg) | Mg shin | CC BY-SA 3.0 |
+| `sobaeksan-snow-ridge.webp` | [File:Snow in Sobaeksan national park.jpg](https://commons.wikimedia.org/wiki/File:Snow_in_Sobaeksan_national_park.jpg) | Joone Hur | CC BY 2.0 |
+| `sobaeksan-hoarfrost.webp` | [File:Hoarfrost on the tree, Sobaek Mt.jpg](https://commons.wikimedia.org/wiki/File:Hoarfrost_on_the_tree,_Sobaek_Mt.jpg) | Potoak | CC BY-SA 3.0 |
+| `sobaeksan-yeonhwabong-pano.webp` | [File:파노라마 연화봉 20171227 093228 Pano.jpg](https://commons.wikimedia.org/wiki/File:%ED%8C%8C%EB%85%B8%EB%9D%BC%EB%A7%88_%EC%97%B0%ED%99%94%EB%B4%89_20171227_093228_Pano.jpg) | Potoak | CC BY-SA 3.0 |
+| `balwangsan-yongpyong-lift.webp` | [File:YongpyeongR4.jpg](https://commons.wikimedia.org/wiki/File:YongpyeongR4.jpg) | Dittwjfsdgkvkdjg | CC BY-SA 4.0 |
+| `balwangsan-yongpyong-slopes.webp` | [File:YongpyeongSki.jpg](https://commons.wikimedia.org/wiki/File:YongpyeongSki.jpg) | Dittwjfsdgkvkdjg | CC BY-SA 4.0 |

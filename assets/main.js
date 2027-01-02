@@ -124,6 +124,20 @@
       date: '2027-01-01T21:30:00+09:00',
       displayDate: '1 January 2027',
       readTime: '31 min read'
+    },
+    {
+      slug: 'taebaeksan-deogyusan-sobaeksan-balwangsan-winter-guide.html',
+      category: 'seasonal',
+      categoryLabel: 'Seasonal Trails',
+      kicker: 'Seasonal · Four snow days',
+      title: 'Korea Winter Snow Hikes Guide: Taebaeksan, Deogyusan, Sobaeksan & Balwangsan Compared',
+      shortTitle: 'Korea winter snow hikes: Taebaeksan, Deogyusan, Sobaeksan & Balwangsan',
+      excerpt: 'Taebaeksan’s rime ridge and snow festival, Deogyusan’s gondola to Hyangjeokbong, Sobaeksan’s wind-scoured alpine ridge and Balwangsan’s cable car and skywalk compared — 2026–27 winter entry windows, snow-warning closures, gondola fares and booking, gear and the trains and buses that reach each trailhead.',
+      image: 'images/taebaeksan-rimeridge.webp',
+      imageAlt: 'Rime-coated shrubs and a snow-covered ridge on Taebaeksan disappearing into low cloud, with a lone walker on the skyline',
+      date: '2027-01-02T21:30:00+09:00',
+      displayDate: '2 January 2027',
+      readTime: '34 min read'
     }
   ];
 
